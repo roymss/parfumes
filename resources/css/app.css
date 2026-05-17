@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+    --font-instrument: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    /* L'ESSENCE Brand Colors */
+    --color-brand-gold: #735C00;
+    --color-brand-light-gold: rgba(212, 175, 55, 0.1);
+    --color-brand-gold-active: #D4AF37;
+    --color-brand-charcoal: #1B1C18;
+    --color-brand-muted: #7F7663;
+    --color-brand-body: #4D4635;
+    --color-brand-cream: #FBF9F2;
+    --color-brand-sand: #F5F4ED;
+    --color-brand-sand-card: #F0EEE7;
+    --color-brand-gray-thumb: #E4E2DC;
+}
